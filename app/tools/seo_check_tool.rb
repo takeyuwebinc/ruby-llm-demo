@@ -1,4 +1,4 @@
-class SeoCheckTool < RubyLLM::Tool
+class SEOCheckTool < RubyLLM::Tool
   description "記事テキストとキーワードリストのSEOチェックを行う"
 
   params do
