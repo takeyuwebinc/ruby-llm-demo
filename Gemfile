@@ -43,7 +43,7 @@ gem "thruster", require: false
 gem "image_processing", "~> 1.2"
 
 # RubyLLM — LLM integration for Ruby [https://github.com/crmne/ruby_llm]
-gem "ruby_llm", "~> 1.14"
+gem "ruby_llm", "~> 1.15"
 # RubyLLM Schema — external Schema class support
 gem "ruby_llm-schema"
 # Async — Fiber-based concurrency for Parallel/Fan-Out patterns
